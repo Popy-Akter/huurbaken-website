@@ -87,7 +87,7 @@ export default function Home() {
  const [lang,setLang] = useState<Lang>("nl");
  const [menu,setMenu] = useState(false);
  const [openFaq,setOpenFaq] = useState<number | null>(0);
- const [sent,setSent] = useState(false);\n const [submitting,setSubmitting] = useState(false);\n const [formError,setFormError] = useState("");
+ const [sent,setSent] = useState(false); const [submitting,setSubmitting] = useState(false); const [formError,setFormError] = useState("");
  const t = copy[lang];
  const [form,setForm] = useState({name:"",email:"",phone:"",property:"",city:"",message:"",consent:false});
  const update = (key:string,value:string|boolean) => setForm(p=>({...p,[key]:value}));
